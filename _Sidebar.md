@@ -1,0 +1,1 @@
+Newest stable releases: [Click here](https://github.com/KWStudios/RageMode/releases)
