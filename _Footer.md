@@ -1,0 +1,1 @@
+&copy; 2015 [KWStudios](https://github.com/KWStudios). All rights reserved.
