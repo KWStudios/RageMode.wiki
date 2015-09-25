@@ -10,9 +10,13 @@ This is the list of all possible RageMode commands and the needed parameters. Al
 * [[/rm remove|Commands#rm-remove-name]]
 * [[/rm stop|Commands#rm-stop-name]]
 * [[/rm reload|Commands#rm-reload]]
+* [[/rm lobbydelay|Commands#rm-lobbydelay-name-seconds]]
+* [[/rm gametime|Commands#rm-gametime-name-minutes]]
+* [[/rm globalmessages|Commands#rm-globalmessages-name-truefalse]]
 * [[/rm join|Commands#rm-join-name]]
 * [[/rm leave|Commands#rm-leave]]
 * [[/rm list|Commands#rm-list]]
+* [[/rm stats|Commands#rm-stats-player]]
 
 ***
 
@@ -78,6 +82,39 @@ This command reloads the config.yml file from disk. You can use this command if 
 
 ***
 
+## /rm lobbydelay {name} {seconds}
+This command sets the time to wait for other players inside the Lobby for the given RageMode game. For example, the default lobby time is 30 seconds but you want *rm_3* to wait 60 seconds, so you type in this command: */rm lobbydelay rm_3 60* and the lobbydelay will be set to 60 seconds for *rm_3*. But be aware, the default lobby time still stays 30 seconds, so every game but *rm_3* will have 30 seconds lobby time.
+
+***Permission:*** ragemode.admin.lobbydelay
+
+### Arguments
+**name:** This is the RageMode games name for which the lobbydelay should be changed. This could be for example *rm_3*.
+**seconds:** This value is the time, how long the given RageMode game will wait for new players if there are already two or more players inside the lobby.
+
+***
+
+## /rm gametime {name} {minutes}
+This command sets the game time for the given RageMode game. For example, the default game time is 5 minutes but you want *rm_3* to have just 3 minutes, so you type in this command: */rm gametime rm_3 3* and the gametime will be set to 3 minutes for *rm_3*. But be aware, the default game time still stays 5 minutes, so every game but *rm_3* will have 5 minutes game time. This value ***must*** be at least 1 or it will be set to 1.
+
+***Permission:*** ragemode.admin.gametime
+
+### Arguments
+**name:** This is the RageMode games name for which the gametime should be changed. This could be for example *rm_3*.
+**seconds:** The gametime value for the given RageMode game will be set to this value.
+
+***
+
+## /rm globalmessages {name} {true|false}
+This command sets the global messages for the given RageMode game to *on* (true) or *off* (false). For example, the default is *false* but you want *rm_3* to show the global messages (If someone dies, it will be shown to everyone who currently plays this game), so you type in this command: */rm globalmessages rm_3 true* and the globalmessages will be set to true for *rm_3*. But be aware, the default globalmessages still stays false, so every game but *rm_3* won't show the global messages. This value ***must*** be either *true* or *false*.
+
+***Permission:*** ragemode.admin.globalmessages
+
+### Arguments
+**name:** This is the RageMode games name for which the globalmessages should be turned on or off. This could be for example *rm_3*.
+**true|false:** The value to which the globalmessages will be set to for the given RageMode game.
+
+***
+
 ## /rm join {name}
 With this command you can join a RageMode game which was fully set up (Game created, Lobby set, at least as much spawns added as the maximum number of players for this game).  
 If you haven't set up the RageMode game, this command won't do anything.
@@ -106,5 +143,15 @@ This command lists all created RageMode games and their current state. The state
 
 ### Arguments
 *No arguments*
+
+***
+
+## /rm stats {player}
+This command shows the statistics for the given Player. The Player name is case insensitive. If you leave the name blank, your own stats will be shown.
+
+***Permission:*** ragemode.rm.stats
+
+### Arguments
+**player:** The Players name for which the RageMode stats should be shown.
 
 ***
