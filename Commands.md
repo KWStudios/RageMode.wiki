@@ -13,6 +13,8 @@ This is the list of all possible RageMode commands and the needed parameters. Al
 * [[/rm lobbydelay|Commands#rm-lobbydelay-name-seconds]]
 * [[/rm gametime|Commands#rm-gametime-name-minutes]]
 * [[/rm globalmessages|Commands#rm-globalmessages-name-truefalse]]
+* [[/rm global|Commands#rm-global-lobbydelaygametimeglobalmessages-secondsminutestruefalse]]
+* [[/rm holo|Commands#rm-holo-addremove]]
 * [[/rm join|Commands#rm-join-name]]
 * [[/rm leave|Commands#rm-leave]]
 * [[/rm list|Commands#rm-list]]
@@ -112,6 +114,30 @@ This command sets the global messages for the given RageMode game to *on* (true)
 ### Arguments
 **name:** This is the RageMode games name for which the globalmessages should be turned on or off. This could be for example *rm_3*.
 **true|false:** The value to which the globalmessages will be set to for the given RageMode game.
+
+***
+
+## /rm global {lobbydelay|gametime|globalmessages} {Seconds|Minutes|true,false}"
+This command changes the default values for the lobbydelay, the gametime or the globalmessages. If you change a default value, all games will have this value except the ones, which you have configured to have another value.
+For example if you want to change the default value for the gametime to 7 minutes, the command should look like that: */rm global gametime 7*
+Or if you want to change the default value for globalmessages to true, this would be the command: */rm global globalmessages true*
+If you want to change one of these values just for one game, you can try the commands which were described before.
+
+***Permission:*** ragemode.admin.global
+
+### Arguments
+**lobbydelay|gametime|globalmessages:** This should be the value you are going to change. This should be *lobbydelay*, *gametime* or *globalmessages*.
+**Seconds|Minutes|true,false:** For the lobbydelay this value should be given in seconds (for example 30), for the gametime in minutes (for example 5) and for the globalmessages, this value should be either true or false.
+
+***
+
+## /rm holo {add|remove}
+With this command you can add or remove Holostats if you have Holographic Displays and ProtocolLib installed. The command */rm holo add* adds the Holostats to your current position. The command */rm holo remove* removes the nearest RageMode Holostats. You can add and remove as many Holostats as you want to.
+
+***Permission:*** ragemode.admin.holo
+
+### Arguments
+**add|remove:** Use *add* if you want to add Holostats to your current position and *remove* if you want to remove the nearest Holostats.
 
 ***
 
