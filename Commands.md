@@ -117,7 +117,7 @@ This command sets the global messages for the given RageMode game to *on* (true)
 
 ***
 
-## /rm global {lobbydelay|gametime|globalmessages} {Seconds|Minutes|true,false}"
+## /rm global {lobbydelay|gametime|globalmessages} {Seconds|Minutes|true,false}
 This command changes the default values for the lobbydelay, the gametime or the globalmessages. If you change a default value, all games will have this value except the ones, which you have configured to have another value.
 For example if you want to change the default value for the gametime to 7 minutes, the command should look like that: */rm global gametime 7*
 Or if you want to change the default value for globalmessages to true, this would be the command: */rm global globalmessages true*
