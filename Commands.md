@@ -14,7 +14,10 @@ This is the list of all possible RageMode commands and the needed parameters. Al
 * [[/rm gametime|Commands#rm-gametime-name-minutes]]
 * [[/rm globalmessages|Commands#rm-globalmessages-name-truefalse]]
 * [[/rm global|Commands#rm-global-lobbydelaygametimeglobalmessages-secondsminutestruefalse]]
+* [[/rm bossbar|Commands#rm-bossbar-truefalse]]
+* [[/rm actionbar|Commands#rm-actionbar-truefalse]]
 * [[/rm holo|Commands#rm-holo-addremove]]
+* [[/rm locale|Commands#rm-locale-code]]
 * [[/rm join|Commands#rm-join-name]]
 * [[/rm leave|Commands#rm-leave]]
 * [[/rm list|Commands#rm-list]]
@@ -131,6 +134,26 @@ If you want to change one of these values just for one game, you can try the com
 
 ***
 
+## /rm bossbar {true|false}
+With this command you can activate/deactivate the Bossbar which shows the current ranks for all Players in your game.
+
+***Permission:*** ragemode.admin.bossbar
+
+### Arguments
+**true|false:** If you set this to true, the Bossbar will be activated, if you set it to false, it will be deactivated.
+
+***
+
+## /rm actionbar {true|false}
+With this command you can activate/deactivate the Actionbar which shows the current ranks for all Players in your game.
+
+***Permission:*** ragemode.admin.actionbar
+
+### Arguments
+**true|false:** If you set this to true, the Actionbar will be activated, if you set it to false, it will be deactivated.
+
+***
+
 ## /rm holo {add|remove}
 With this command you can add or remove Holostats if you have Holographic Displays and ProtocolLib installed. The command */rm holo add* adds the Holostats to your current position. The command */rm holo remove* removes the nearest RageMode Holostats. You can add and remove as many Holostats as you want to.
 
@@ -138,6 +161,16 @@ With this command you can add or remove Holostats if you have Holographic Displa
 
 ### Arguments
 **add|remove:** Use *add* if you want to add Holostats to your current position and *remove* if you want to remove the nearest Holostats.
+
+***
+
+## /rm locale {code}
+With this command you can change all the output to another language (default is english). Currently there are French (fr) and English (en) available but we are working at more. If you want to add your own language, copy the `en.json` from the `locale` folder and name it whatever you want (for example `de.json`. Now open your file and change the messages to whatever language you want to. After a reload (`/rm reload`) your language will be available. If you now execute the command `/rm locale de`, it will work.
+
+***Permission:*** ragemode.admin.locale
+
+### Arguments
+**code:** The language code (filename) for the language you want to switch to.
 
 ***
 
