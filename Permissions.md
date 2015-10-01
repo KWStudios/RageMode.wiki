@@ -56,7 +56,7 @@ Allows a player to use the command [[/rm add {name} {maxplayers}|Commands#rm-add
 Allows a player to use the command [[/rm lobby {name}|Commands#rm-lobby-name]] which sets the lobby for the given RageMode game to the Player's current position.
 
 **ragemode.admin.addspawn**  
-Allows a player to use the command [[/rm addspawn {name}|Commands#rm-addpsawn-name]].
+Allows a player to use the command [[/rm addspawn {name}|Commands#rm-addspawn-name]].
 
 **ragemode.admin.remove**  
 Allows a player to use the command [[/rm remove {name}|Commands#rm-remove-name]].
