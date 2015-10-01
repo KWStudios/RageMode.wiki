@@ -1,7 +1,7 @@
 # RageMode Permissions
 
 ## ragemode.rm.*
-Allows a player to use standard functions as [[/rm join {name}|Commands#rm-join-name]] or [[/rm leave {name}|Commands#rm-leave]].
+Allows a player to use standard functions as [[/rm join {name}|Commands#rm-join-name]] or [[/rm leave|Commands#rm-leave]].
 This permission is a default permission, if you don't want a group to have these functions, you must explicitly remove them from a group. For example with PermissionsEx it would look like that:
 
 ```YAML
