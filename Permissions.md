@@ -74,19 +74,19 @@ Allows a player to use the command [[/rm lobbydelay {name} {seconds}|Commands#rm
 Allows a player to use the command [[/rm gametime {name} {minutes}|Commands#rm-gametime-name-minutes]].
 
 **ragemode.admin.globalmessages**  
-Allows a player to use the command [[/rm globalmessages {name} {true|false}|Commands#rm-globalmessages-name-truefalse]].
+Allows a player to use the command [[/rm globalmessages {name} {true,false}|Commands#rm-globalmessages-name-truefalse]].
 
 **ragemode.admin.global**  
 Allows a player to use the command [[/rm global {...} {...}|Commands#rm-global-lobbydelaygametimeglobalmessages-secondsminutestruefalse]].
 
 **ragemode.admin.bossbar**  
-Allows a player to use the command [[/rm bossbar {true|false}|Commands#rm-bossbar-truefalse]].
+Allows a player to use the command [[/rm bossbar {true,false}|Commands#rm-bossbar-truefalse]].
 
 **ragemode.admin.actionbar**  
-Allows a player to use the command [[/rm actionbar {true|false}|Commands#rm-actionbar-truefalse]].
+Allows a player to use the command [[/rm actionbar {true,false}|Commands#rm-actionbar-truefalse]].
 
 **ragemode.admin.holo**  
-Allows a player to use the command [[/rm holo {add|remove}|Commands#rm-holo-addremove]].
+Allows a player to use the command [[/rm holo {add,remove}|Commands#rm-holo-addremove]].
 
 **ragemode.admin.locale**  
 Allows a player to use the command [[/rm locale {code}|Commands#rm-locale-code]].
